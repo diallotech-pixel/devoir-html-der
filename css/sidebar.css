@@ -1,0 +1,31 @@
+.sidebar{
+    background-image: url('../images/background-sidebar.svg');
+    height: 100vh;
+    background-size: cover;
+}
+.sidebar-content{
+    margin: 20px;
+}
+.logo{
+    padding-bottom: 30px;
+}
+.logo img{
+    width: 113px;
+    height: 38px;
+}
+.nav-start{
+    padding-bottom: 160px;
+}
+
+.menu{
+    font-size: smaller;
+    padding-bottom: 10px;
+}
+.menu a{
+    color: gray;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    color: gray;
+}
